@@ -1,5 +1,13 @@
 """ScoreSpotter look and feel, shared by every page (matches the landing page)."""
+import base64
+import io
+from functools import lru_cache
+from pathlib import Path
+
 import streamlit as st
+
+MASCOT_IMAGE = Path(__file__).parent.parent / "assets" / "scorespotter-mascot.png"
+MASCOT_SIZE_PX = 96  # source is 1254px; shrunk (2x the 48px display size) so it is cheap to embed on every run
 
 THEME_CSS = """
 <style>
@@ -17,8 +25,10 @@ h1, h2, h3 { font-family:'Bricolage Grotesque',sans-serif; font-weight:800;
 [data-testid="stSidebar"] { background:#fff; }
 
 .wordmark { font-family:'Bricolage Grotesque',sans-serif; font-weight:800;
-  font-size:1.4rem; letter-spacing:-0.01em; padding:.25rem 0 1.25rem; }
+  font-size:1.4rem; letter-spacing:-0.01em; padding:.25rem 0 1.25rem;
+  display:flex; align-items:center; gap:.5rem; }
 .wordmark span { color:var(--mat); }
+.wordmark img { height:3rem; width:3rem; object-fit:contain; }
 
 .stButton > button:not([data-testid="stBaseButton-tertiary"]), .stDownloadButton > button {
   background:var(--mat); color:#fff; border:2px solid var(--mat); border-radius:6px;
@@ -46,5 +56,21 @@ def apply_theme(content_top: str | None = None) -> None:
     st.markdown(THEME_CSS + extra, unsafe_allow_html=True)
 
 
+@lru_cache(maxsize=1)
+def _mascot_data_uri() -> str:
+    """Small base64 PNG of the mascot, or "" if the file is missing."""
+    if not MASCOT_IMAGE.exists():
+        return ""
+    from PIL import Image
+
+    with Image.open(MASCOT_IMAGE) as im:
+        im.thumbnail((MASCOT_SIZE_PX, MASCOT_SIZE_PX))
+        buf = io.BytesIO()
+        im.save(buf, format="PNG", optimize=True)
+    return "data:image/png;base64," + base64.b64encode(buf.getvalue()).decode()
+
+
 def wordmark_html() -> str:
-    return '<div class="wordmark">Score<span>Spotter</span></div>'
+    uri = _mascot_data_uri()
+    mascot = f'<img src="{uri}" alt="ScoreSpotter mascot">' if uri else ""
+    return f'<div class="wordmark">{mascot}<div>Score<span>Spotter</span></div></div>'

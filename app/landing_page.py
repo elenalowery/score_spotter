@@ -9,6 +9,8 @@ from pathlib import Path
 
 import streamlit as st
 
+from app.theme import wordmark_html
+
 HERO_IMAGE = Path(__file__).parent.parent / "assets" / "gymnastics-arena-hero-2240x700.png"
 
 
@@ -58,8 +60,8 @@ header { visibility:hidden; }
 st.markdown(CSS, unsafe_allow_html=True)
 
 st.markdown(
-    """
-<div class="wordmark">Score<span>Spotter</span></div>
+    wordmark_html()
+    + """
 <div class="hero">
 <h1>Audit execution scores</h1>
 <p>Upload competition results, review analysis and save reports.</p>
