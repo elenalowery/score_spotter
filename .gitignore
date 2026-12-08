@@ -1,0 +1,14 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Local SQLite database
+*.db
+*.db-shm
+*.db-wal
+
+# OS / tooling
+.DS_Store
+.bob/

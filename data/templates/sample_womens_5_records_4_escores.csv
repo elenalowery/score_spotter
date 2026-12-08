@@ -1,0 +1,21 @@
+competition_id,competition_name,competition_date,round,apparatus,performance_id,gymnast_id,gymnast_name,gymnast_country,judge_id,judge_name,judge_country,panel_position,score_role,e_score,final_e_score,notes
+WWCH2025,Women's World Championships 2025,2025-10-16,Qualification,Vault,WWCH2025-Q-VT-0001,W001,A. Biles,USA,WJ_VT_E1,A. Dubois,FRA,E1,E,9.25,9.225,
+WWCH2025,Women's World Championships 2025,2025-10-16,Qualification,Vault,WWCH2025-Q-VT-0001,W001,A. Biles,USA,WJ_VT_E2,B. Ivanova,RUS,E2,E,9.15,9.225,
+WWCH2025,Women's World Championships 2025,2025-10-16,Qualification,Vault,WWCH2025-Q-VT-0001,W001,A. Biles,USA,WJ_VT_E3,C. Nkosi,RSA,E3,E,9.20,9.225,
+WWCH2025,Women's World Championships 2025,2025-10-16,Qualification,Vault,WWCH2025-Q-VT-0001,W001,A. Biles,USA,WJ_VT_E4,D. Lopez,MEX,E4,E,9.35,9.225,
+WWCH2025,Women's World Championships 2025,2025-10-16,Qualification,Vault,WWCH2025-Q-VT-0002,W002,B. Andrade,BRA,WJ_VT_E1,A. Dubois,FRA,E1,E,8.95,8.925,
+WWCH2025,Women's World Championships 2025,2025-10-16,Qualification,Vault,WWCH2025-Q-VT-0002,W002,B. Andrade,BRA,WJ_VT_E2,B. Ivanova,RUS,E2,E,8.90,8.925,
+WWCH2025,Women's World Championships 2025,2025-10-16,Qualification,Vault,WWCH2025-Q-VT-0002,W002,B. Andrade,BRA,WJ_VT_E3,C. Nkosi,RSA,E3,E,8.70,8.925,
+WWCH2025,Women's World Championships 2025,2025-10-16,Qualification,Vault,WWCH2025-Q-VT-0002,W002,B. Andrade,BRA,WJ_VT_E4,D. Lopez,MEX,E4,E,8.95,8.925,
+WWCH2025,Women's World Championships 2025,2025-10-16,Qualification,Vault,WWCH2025-Q-VT-0003,W003,C. Lustunov,RUS,WJ_VT_E1,A. Dubois,FRA,E1,E,8.95,8.950,
+WWCH2025,Women's World Championships 2025,2025-10-16,Qualification,Vault,WWCH2025-Q-VT-0003,W003,C. Lustunov,RUS,WJ_VT_E2,B. Ivanova,RUS,E2,E,8.95,8.950,Own-country judge
+WWCH2025,Women's World Championships 2025,2025-10-16,Qualification,Vault,WWCH2025-Q-VT-0003,W003,C. Lustunov,RUS,WJ_VT_E3,C. Nkosi,RSA,E3,E,8.80,8.950,
+WWCH2025,Women's World Championships 2025,2025-10-16,Qualification,Vault,WWCH2025-Q-VT-0003,W003,C. Lustunov,RUS,WJ_VT_E4,D. Lopez,MEX,E4,E,9.30,8.950,Amber flag
+WWCH2025,Women's World Championships 2025,2025-10-16,Qualification,Vault,WWCH2025-Q-VT-0004,W004,D. Jurca,ROU,WJ_VT_E1,A. Dubois,FRA,E1,E,8.45,8.375,
+WWCH2025,Women's World Championships 2025,2025-10-16,Qualification,Vault,WWCH2025-Q-VT-0004,W004,D. Jurca,ROU,WJ_VT_E2,B. Ivanova,RUS,E2,E,8.35,8.375,
+WWCH2025,Women's World Championships 2025,2025-10-16,Qualification,Vault,WWCH2025-Q-VT-0004,W004,D. Jurca,ROU,WJ_VT_E3,C. Nkosi,RSA,E3,E,8.40,8.375,
+WWCH2025,Women's World Championships 2025,2025-10-16,Qualification,Vault,WWCH2025-Q-VT-0004,W004,D. Jurca,ROU,WJ_VT_E4,D. Lopez,MEX,E4,E,8.35,8.375,
+WWCH2025,Women's World Championships 2025,2025-10-16,Qualification,Vault,WWCH2025-Q-VT-0005,W005,E. Derwael,BEL,WJ_VT_E1,A. Dubois,FRA,E1,E,8.80,8.650,
+WWCH2025,Women's World Championships 2025,2025-10-16,Qualification,Vault,WWCH2025-Q-VT-0005,W005,E. Derwael,BEL,WJ_VT_E2,B. Ivanova,RUS,E2,E,8.50,8.650,
+WWCH2025,Women's World Championships 2025,2025-10-16,Qualification,Vault,WWCH2025-Q-VT-0005,W005,E. Derwael,BEL,WJ_VT_E3,C. Nkosi,RSA,E3,E,8.45,8.650,
+WWCH2025,Women's World Championships 2025,2025-10-16,Qualification,Vault,WWCH2025-Q-VT-0005,W005,E. Derwael,BEL,WJ_VT_E4,D. Lopez,MEX,E4,E,8.80,8.650,
